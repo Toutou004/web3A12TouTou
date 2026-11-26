@@ -1,7 +1,12 @@
-.venv/
+# Django
 __pycache__/
 *.py[cod]
 db.sqlite3
+toutou.sqlite3
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables
 .env
-staticfiles/
-.vscode/
